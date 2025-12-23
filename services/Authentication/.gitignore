@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.env
+*.pyc
+signin_payload.json
+test_signin.py

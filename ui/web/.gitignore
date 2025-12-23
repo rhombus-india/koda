@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+
+# Node
+/node_modules/
+package-lock.json
+
+# Build
+/dist/
+/build/
+/.react-router/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
